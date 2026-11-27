@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Worst Survey Ever</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>Worst Survey Ever</h1>
+    <div>
+        <p>First Name</p>
+
+        <input id="numberInput" type="text">
+
+        <p id="warning" class="warning">
+            <span class="warning-icon">!</span> Must be a number
+        </p>
+
+        <script>
+            const input = document.getElementById("numberInput");
+            const warning = document.getElementById("warning");
+
+            input.addEventListener("input", function() {
+                if (input.value !== "" && isNaN(input.value)) {
+                    warning.style.display = "block";
+                } else {
+                    warning.style.display = "none";
+                }
+            });
+        </script>
+    </div>
+    <div>
+        <p>What is a Microphone?</p>
+
+        <input type="radio" id="mic-true" name="mic-qn" value="true-mic">
+        <label for="mic-true">True</label>
+
+        <br>
+
+        <input type="radio" id="mic-false" name="mic-qn" value="false-mic">
+        <label for="mic-false">False</label>
+    </div>
+    <div>
+        <p>Enter your age</p>
+
+        <input id="ageInput" type="number">
+
+        <p id="ageWarning">User with this age already exists</p>
+
+        <script>
+            const ageInput = document.getElementById("ageInput");
+            const ageWarning = document.getElementById("ageWarning");
+
+            ageWarning.style.display = "none";
+            ageWarning.style.color = "red";
+
+            ageInput.addEventListener("input", function() {
+                if (ageInput.value !== "") {
+                    ageWarning.style.display = "block";
+                } else {
+                    ageWarning.style.display = "none";
+                }
+            });
+        </script>
+    </div>
+    <div>
+        <p>Are you under the age of 18?</p>
+
+        <select>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+        </select>
+
+        <br>
+
+        If under the age of 18, please state why.
+
+        <br>
+
+        <textarea></textarea>
+    </div>
+    <div>
+        <p>What gender do you identify as?</p>
+        <input type="radio" id="male" name="gender">
+        <label for="male">Male</label>
+        <br>
+        <input type="radio" id="option-2" name="gender">
+        <label for="option-2">Option 2</label>
+        <br>
+        <input type="radio" id="woman" name="gender">
+        <label for="woman">Woman</label>
+        <br>
+        <input type="radio" id="other" name="gender">
+        <label for="other">other</label>
+        <br>
+        <input type="radio" id="unexpect-item-bag-area" name="gender">
+        <label for="unexpect-item-bag-area">Unexpected item in bagging area</label>
+        <br>
+        <input type="radio" id="greenland" name="gender">
+        <label for="greenland">Greenland</label>
+    </div>
+    <button type="submit" class="buton">Send</button>
+    <button type="reset" class="buton">Reset</button>
+</body>
+</html>

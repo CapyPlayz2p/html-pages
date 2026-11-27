@@ -1,0 +1,38 @@
+.warning {
+    color: red;
+    display: none;
+    }
+
+.warning-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 18px;
+    height: 18px;
+    border: 2px solid red;
+    border-radius: 50%;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+body {
+    background-color: lightblue;
+}
+        
+div {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: white;
+}
+
+button {
+    border-radius: 5px;
+    background: linear-gradient(to bottom, white, lightgray);
+}
+
+.buton {
+    height: 100px;
+    width: 400px;
+}
