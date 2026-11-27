@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cool login page</title>
+<style>
+body {display:flex;flex-direction: column;align-items: center;
+justify-content:center;background-color: white;height:100vh;margin:0; padding:0;}
+a{text-decoration: none;color:lightblue;}
+button, input {height: 50px; width:70vw;border-radius:25px;}
+button {background-color: lightblue; color: white;cursor: pointer;}
+span, a {font-size: 20px;}
+span {color: lightgray;}
+.login {padding: 50px 5vw; width:80vw;height:40vh;border-radius:10px;display:flex;flex-direction: column;align-items:center;justify-content:center; box-shadow: 10px 10px 10px black; border: 1px solid black;}
+#toast {bottom:0;transition:transform 0.5s cubic-bezier(0, 0.39, 0, 0.12), opacity 0.4s; opacity:0;text-align:center;width:100px;border:1px solid black;position:fixed;margin:0;min-width:250px; padding: 12px; border-radius: 10px; background-color: white;}
+#toast.sucess{transform: translateY(-20px);opacity:1;box-shadow:10px 10px 10px rgb(50,255,50);}
+#toast.fail{transform: translateY(-20px);opacity:1;box-shadow: 10px 10px 10px red;}
+</style>
+</head>
+<body>
+<div class="login">
+<h2> Log In </h2>
+<input type="text" placeholder="Username" id="user" maxlength="20">
+<input type="password" placeholder="Password" id="pass">
+<button type="submit" id="submit">Log In</button>
+<br>
+<a href="example">Forgot password?</a>
+<br>
+<div>
+<span>Don't have an account?</span>
+<a href="example">Sign up.</a>
+</div>
+</div>
+<div id="toast">
+<p id="toast-message"></p>
+</div>
+<script>
+const username=document.getElementById("user")
+const password=document.getElementById("pass")
+const loginButton=document.getElementById("submit")
+const toastMsg=document.getElementById("toast-message")
+const toast=document.getElementById("toast")
+
+
+loginButton.addEventListener("click", ()=>{
+if (username.value===""||password.value==="") {
+toastMsg.textContent="Cannot log in. Please fill in BOTH input fields."
+toast.classList.remove("sucess")
+toast.classList.add("fail")
+} else {
+toastMsg.textContent="Logging you in..."
+toast.classList.remove("fail")
+toast.classList.add("sucess")
+}})
+</script>
+</body>
+</html>
+        
