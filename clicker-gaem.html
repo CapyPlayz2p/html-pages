@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Clicker Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p id="click-counter">Clicks: <span id="click-num">0</span><br>
+    Click-power: <span id="click-increment-visuals">1</span>
+    <br>Click multiplier: <span id="click-multiplier">1</span></p>
+    <button id="click" type="button"></button>
+    <div id="hamburger">
+        <span class="hamburger-line" id="line1"></span>
+        <span class="hamburger-line" id="line2"></span>
+        <span class="hamburger-line" id="line3"></span>
+    </div>
+
+    <div id="upgrade-menu">
+        <div class="upgrade" id="more-clicks1">
+            <span class="title">More Clicks</span>
+            <p>+1 click power</p>
+            <p>Price: <span id="more-clicks1-price">10</span></p>
+            <button id="buy-more-clicks1" type="button">Buy</button>
+            <br>
+            <span id="more-clicks1-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="auto-click1">
+            <span class="title">Auto Click</span>
+            <p>+1 auto click/s</p>
+            <p>Price: <span id="auto-click1-price">15</span></p>
+            <button id="buy-auto-click1" type="button">Buy</button>
+            <br>
+            <span id="auto-click1-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="more-clicks2">
+            <span class="title">More Clicks</span>
+            <p>+5 click power</p>
+            <p>Price: <span id="more-clicks2-price">50</span></p>
+            <button id="buy-more-clicks2" type="button">Buy</button>
+            <br>
+            <span id="more-clicks2-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="click-multiplier1">
+            <span class="title">Click Multiplier</span>
+            <p>+0.25x clicks</p>
+            <p>Price: <span id="click-multiplier1-price">50</span></p>
+            <button id="buy-click-multiplier1" type="button">Buy</button>
+            <br>
+            <span id="click-multiplier1-not-enough">Not Enough Clicks</span>
+        </div>
+
+        <div class="upgrade" id="more-clicks3">
+            <span class="title">More Clicks</span>
+            <p>+10 click power</p>
+            <p>Price: <span id="more-clicks3-price">100</span></p>
+            <button id="buy-more-clicks3" type="button">Buy</button>
+            <br>
+            <span id="more-clicks3-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="auto-click2">
+            <span class="title">Auto Click</span>
+            <p>+10 auto click/s</p>
+            <p>Price: <span id="auto-click2-price">150</span></p>
+            <button id="buy-auto-click2" type="button">Buy</button>
+            <br>
+            <span id="auto-click2-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="more-clicks4">
+            <span class="title">More Clicks</span>
+            <p>+50 click power</p>
+            <p>Price: <span id="more-clicks4-price">500</span></p>
+            <button id="buy-more-clicks4" type="button">Buy</button>
+            <br>
+            <span id="more-clicks4-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="click-multiplier2">
+            <span class="title">Click Multiplier</span>
+            <p>+2.5x clicks</p>
+            <p>Price: <span id="click-multiplier2-price">500</span></p>
+            <button id="buy-click-multiplier2" type="button">Buy</button>
+            <br>
+            <span id="click-multiplier2-not-enough">Not Enough Clicks</span>
+        </div>
+
+        <div class="upgrade" id="more-clicks5">
+            <span class="title">More Clicks</span>
+            <p>+100 click power</p>
+            <p>Price: <span id="more-clicks5-price">1000</span></p>
+            <button id="buy-more-clicks5" type="button">Buy</button>
+            <br>
+            <span id="more-clicks5-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="auto-click3">
+            <span class="title">Auto Click</span>
+            <p>+100 auto click/s</p>
+            <p>Price: <span id="auto-click3-price">1500</span></p>
+            <button id="buy-auto-click3" type="button">Buy</button>
+            <br>
+            <span id="auto-click3-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="more-clicks6">
+            <span class="title">More Clicks</span>
+            <p>+500 click power</p>
+            <p>Price: <span id="more-clicks6-price">5000</span></p>
+            <button id="buy-more-clicks6" type="button">Buy</button>
+            <br>
+            <span id="more-clicks6-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="click-multiplier3">
+            <span class="title">Click Multiplier</span>
+            <p>+25x clicks</p>
+            <p>Price: <span id="click-multiplier3-price">5000</span></p>
+            <button id="buy-click-multiplier3" type="button">Buy</button>
+            <br>
+            <span id="click-multiplier3-not-enough">Not Enough Clicks</span>
+        </div>
+
+        <div class="upgrade" id="more-clicks7">
+            <span class="title">More Clicks</span>
+            <p>+1000 click power</p>
+            <p>Price: <span id="more-clicks7-price">10000</span></p>
+            <button id="buy-more-clicks7" type="button">Buy</button>
+            <br>
+            <span id="more-clicks7-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="auto-click4">
+            <span class="title">Auto Click</span>
+            <p>+1000 auto click/s</p>
+            <p>Price: <span id="auto-click4-price">15000</span></p>
+            <button id="buy-auto-click4" type="button">Buy</button>
+            <br>
+            <span id="auto-click4-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="more-clicks8">
+            <span class="title">More Clicks</span>
+            <p>+5000 click power</p>
+            <p>Price: <span id="more-clicks8-price">50000</span></p>
+            <button id="buy-more-clicks8" type="button">Buy</button>
+            <br>
+            <span id="more-clicks8-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="click-multiplier4">
+            <span class="title">Click Multiplier</span>
+            <p>+250x clicks</p>
+            <p>Price: <span id="click-multiplier4-price">50000</span></p>
+            <button id="buy-click-multiplier4" type="button">Buy</button>
+            <br>
+            <span id="click-multiplier4-not-enough">Not Enough Clicks</span>
+        </div>
+
+        <div class="upgrade" id="more-clicks9">
+            <span class="title">More Clicks</span>
+            <p>+10000 click power</p>
+            <p>Price: <span id="more-clicks9-price">100000</span></p>
+            <button id="buy-more-clicks9" type="button">Buy</button>
+            <br>
+            <span id="more-clicks9-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="auto-click5">
+            <span class="title">Auto Click</span>
+            <p>+10000 auto click/s</p>
+            <p>Price: <span id="auto-click5-price">150000</span></p>
+            <button id="buy-auto-click5" type="button">Buy</button>
+            <br>
+            <span id="auto-click5-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="more-clicks10">
+            <span class="title">More Clicks</span>
+            <p>+50000 click power</p>
+            <p>Price: <span id="more-clicks10-price">500000</span></p>
+            <button id="buy-more-clicks10" type="button">Buy</button>
+            <br>
+            <span id="more-clicks10-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="click-multiplier5">
+            <span class="title">Click Multiplier</span>
+            <p>+2500x clicks</p>
+            <p>Price: <span id="click-multiplier5-price">500000</span></p>
+            <button id="buy-click-multiplier5" type="button">Buy</button>
+            <br>
+            <span id="click-multiplier5-not-enough">Not Enough Clicks</span>
+        </div>
+
+        <div class="upgrade" id="more-clicks11">
+            <span class="title">More Clicks</span>
+            <p>+100000 click power</p>
+            <p>Price: <span id="more-clicks11-price">1000000</span></p>
+            <button id="buy-more-clicks11" type="button">Buy</button>
+            <br>
+            <span id="more-clicks11-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="auto-click6">
+            <span class="title">Auto Click</span>
+            <p>+100000 auto click/s</p>
+            <p>Price: <span id="auto-click6-price">1500000</span></p>
+            <button id="buy-auto-click6" type="button">Buy</button>
+            <br>
+            <span id="auto-click6-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="more-clicks12">
+            <span class="title">More Clicks</span>
+            <p>+500000 click power</p>
+            <p>Price: <span id="more-clicks12-price">5000000</span></p>
+            <button id="buy-more-clicks12" type="button">Buy</button>
+            <br>
+            <span id="more-clicks12-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="click-multiplier6">
+            <span class="title">Click Multiplier</span>
+            <p>+25000x clicks</p>
+            <p>Price: <span id="click-multiplier6-price">5000000</span></p>
+            <button id="buy-click-multiplier6" type="button">Buy</button>
+            <br>
+            <span id="click-multiplier6-not-enough">Not Enough Clicks</span>
+        </div>
+
+        <div class="upgrade" id="more-clicks13">
+            <span class="title">More Clicks</span>
+            <p>+1000000 click power</p>
+            <p>Price: <span id="more-clicks13-price">10000000</span></p>
+            <button id="buy-more-clicks13" type="button">Buy</button>
+            <br>
+            <span id="more-clicks13-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="auto-click7">
+            <span class="title">Auto Click</span>
+            <p>+1000000 auto click/s</p>
+            <p>Price: <span id="auto-click7-price">15000000</span></p>
+            <button id="buy-auto-click7" type="button">Buy</button>
+            <br>
+            <span id="auto-click7-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="more-clicks14">
+            <span class="title">More Clicks</span>
+            <p>+5000000 click power</p>
+            <p>Price: <span id="more-clicks14-price">50000000</span></p>
+            <button id="buy-more-clicks14" type="button">Buy</button>
+            <br>
+            <span id="more-clicks14-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="click-multiplier7">
+            <span class="title">Click Multiplier</span>
+            <p>+250000x clicks</p>
+            <p>Price: <span id="click-multiplier7-price">50000000</span></p>
+            <button id="buy-click-multiplier7" type="button">Buy</button>
+            <br>
+            <span id="click-multiplier7-not-enough">Not Enough Clicks</span>
+        </div>
+
+        <div class="upgrade" id="more-clicks15">
+            <span class="title">More Clicks</span>
+            <p>+10000000 click power</p>
+            <p>Price: <span id="more-clicks15-price">100000000</span></p>
+            <button id="buy-more-clicks15" type="button">Buy</button>
+            <br>
+            <span id="more-clicks15-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="auto-click8">
+            <span class="title">Auto Click</span>
+            <p>+10000000 auto click/s</p>
+            <p>Price: <span id="auto-click8-price">150000000</span></p>
+            <button id="buy-auto-click8" type="button">Buy</button>
+            <br>
+            <span id="auto-click8-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="more-clicks16">
+            <span class="title">More Clicks</span>
+            <p>+50000000 click power</p>
+            <p>Price: <span id="more-clicks16-price">500000000</span></p>
+            <button id="buy-more-clicks16" type="button">Buy</button>
+            <br>
+            <span id="more-clicks16-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="click-multiplier8">
+            <span class="title">Click Multiplier</span>
+            <p>+2500000x clicks</p>
+            <p>Price: <span id="click-multiplier8-price">500000000</span></p>
+            <button id="buy-click-multiplier8" type="button">Buy</button>
+            <br>
+            <span id="click-multiplier8-not-enough">Not Enough Clicks</span>
+        </div>
+
+        <div class="upgrade" id="more-clicks17">
+            <span class="title">More Clicks</span>
+            <p>+100000000 click power</p>
+            <p>Price: <span id="more-clicks17-price">1000000000</span></p>
+            <button id="buy-more-clicks17" type="button">Buy</button>
+            <br>
+            <span id="more-clicks17-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="auto-click9">
+            <span class="title">Auto Click</span>
+            <p>+100000000 auto click/s</p>
+            <p>Price: <span id="auto-click9-price">1500000000</span></p>
+            <button id="buy-auto-click9" type="button">Buy</button>
+            <br>
+            <span id="auto-click9-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="more-clicks18">
+            <span class="title">More Clicks</span>
+            <p>+500000000 click power</p>
+            <p>Price: <span id="more-clicks18-price">5000000000</span></p>
+            <button id="buy-more-clicks18" type="button">Buy</button>
+            <br>
+            <span id="more-clicks18-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="click-multiplier9">
+            <span class="title">Click Multiplier</span>
+            <p>+25000000x clicks</p>
+            <p>Price: <span id="click-multiplier9-price">5000000000</span></p>
+            <button id="buy-click-multiplier9" type="button">Buy</button>
+            <br>
+            <span id="click-multiplier9-not-enough">Not Enough Clicks</span>
+        </div>
+
+        <div class="upgrade" id="more-clicks19">
+            <span class="title">More Clicks</span>
+            <p>+1000000000 click power</p>
+            <p>Price: <span id="more-clicks19-price">10000000000</span></p>
+            <button id="buy-more-clicks19" type="button">Buy</button>
+            <br>
+            <span id="more-clicks19-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="auto-click10">
+            <span class="title">Auto Click</span>
+            <p>+1000000000 auto click/s</p>
+            <p>Price: <span id="auto-click10-price">15000000000</span></p>
+            <button id="buy-auto-click10" type="button">Buy</button>
+            <br>
+            <span id="auto-click10-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="more-clicks20">
+            <span class="title">More Clicks</span>
+            <p>+5000000000 click power</p>
+            <p>Price: <span id="more-clicks20-price">50000000000</span></p>
+            <button id="buy-more-clicks20" type="button">Buy</button>
+            <br>
+            <span id="more-clicks20-not-enough">Not Enough Clicks</span>
+        </div>
+        <div class="upgrade" id="click-multiplier10">
+            <span class="title">Click Multiplier</span>
+            <p>+250000000x clicks</p>
+            <p>Price: <span id="click-multiplier10-price">50000000000</span></p>
+            <button id="buy-click-multiplier10" type="button">Buy</button>
+            <br>
+            <span id="click-multiplier10-not-enough">Not Enough Clicks</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
